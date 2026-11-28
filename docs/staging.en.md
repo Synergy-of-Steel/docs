@@ -4,13 +4,20 @@ Overview of the alliance's staging systems and the doctrines flown there.
 
 ## AH-B84 (Death Clone)
 
-* Nightmare
 * Barghest
 * Jackdaw
 * Machariel
 * Cerberus
 * T3C
+* Capitals (alle)
 
+## DO6H-Q (Jump Clone)
+
+* Nightmare
+* T3C
+* Jackdaw
+* Capitals (Fax + Command Carrier)
+  
 ## 1DH-SX (Jump Clone)
 
 * Muninn (Armor)

@@ -17,6 +17,15 @@
 * T3C
 * Jackdaw
 * Capitals (Fax + Command Carrier)
+
+## X47L-Q (Jump Clone)
+
+* WinCo Raven
+* WinCo Maelstrom
+* WinCo Zealot
+* WinCo Cerberus
+* WinCo Muninn
+* WinCo Capitals (WinCo-Fit)
   
 ## 1DH-SX (Jump Clone)
 
@@ -25,4 +34,4 @@
 
 ## 4-HWWF (Jump Clone)
 
-* WinCo-Doctrines
+* Alle WinCo-Doctrines

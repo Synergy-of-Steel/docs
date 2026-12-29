@@ -18,6 +18,15 @@ Overview of the alliance's staging systems and the doctrines flown there.
 * Jackdaw
 * Capitals (Fax + Command Carrier)
   
+## X47L-Q (Jump Clone)
+
+* WinCo Raven
+* WinCo Maelstrom
+* WinCo Zealot
+* WinCo Cerberus
+* WinCo Muninn
+* WinCo Capitals (WinCo-Fit)
+  
 ## 1DH-SX (Jump Clone)
 
 * Muninn (Armor)
